@@ -606,7 +606,7 @@ init();
   );
 }
 
-const RCOLORS: Record<string, string> = { "典藏": "#9B59B6", "神秘": "#FF6B6B", "限定": "#E74C3C", "高端": "#F39C12", "普通": "#3498DB", "常见": "#27AE60" };
+const RCOLORS: Record<string, string> = { "典藏": "#9B59B6", "神秘": "#FF6B6B", "限定": "#E74C3C", "高端": "#F39C12", "常见": "#27AE60" };
 const T = TouchableOpacity;
 const styles = StyleSheet.create({
   ct: { flex: 1, backgroundColor: colors.background },

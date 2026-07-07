@@ -4,8 +4,7 @@ export enum Rarity {
   MYTHIC = "神秘",       // 彩虹 - 彩蛋级，爆率最低
   LIMITED = "限定",      // 红色 - 活动限定
   EPIC = "高端",         // 橙色 - 中高级
-  RARE = "普通",         // 蓝色
-  COMMON = "常见",       // 绿色
+  COMMON = "常见",       // 绿色（原"普通"合并入"常见"）
 }
 
 export const RARITY_ORDER: Rarity[] = [
@@ -13,7 +12,6 @@ export const RARITY_ORDER: Rarity[] = [
   Rarity.MYTHIC,
   Rarity.LIMITED,
   Rarity.EPIC,
-  Rarity.RARE,
   Rarity.COMMON,
 ];
 
@@ -22,7 +20,6 @@ export const RARITY_COLORS: Record<Rarity, string> = {
   [Rarity.MYTHIC]: "rainbow",
   [Rarity.LIMITED]: "#E74C3C",
   [Rarity.EPIC]: "#F39C12",
-  [Rarity.RARE]: "#3498DB",
   [Rarity.COMMON]: "#27AE60",
 };
 
@@ -32,8 +29,7 @@ export const NORMAL_CHEST_DROP_WEIGHTS: Record<Rarity, number> = {
   [Rarity.MYTHIC]: 1.5,
   [Rarity.LIMITED]: 4,
   [Rarity.EPIC]: 12,
-  [Rarity.RARE]: 30,
-  [Rarity.COMMON]: 48.5,
+  [Rarity.COMMON]: 78.5,
 };
 
 // ── 高级多人宝箱掉落权重 ──
@@ -42,7 +38,6 @@ export const ADVANCED_CHEST_DROP_WEIGHTS: Record<Rarity, number> = {
   [Rarity.MYTHIC]: 10,
   [Rarity.LIMITED]: 20,
   [Rarity.EPIC]: 50,
-  [Rarity.RARE]: 0,
   [Rarity.COMMON]: 0,
 };
 

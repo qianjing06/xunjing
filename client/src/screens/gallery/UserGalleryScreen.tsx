@@ -6,7 +6,7 @@ import { EmptyState } from "../../components/EmptyState";
 import { RARITY_COLORS } from "../../utils/constants";
 import { getUserCollections } from "../../services/collection.api";
 
-const RARITY_ORDER = ["典藏", "神秘", "限定", "高端", "普通", "常见"];
+const RARITY_ORDER = ["典藏", "神秘", "限定", "高端", "常见"];
 
 function chunkRows(items: any[]): any[][] {
   const rows: any[][] = [];

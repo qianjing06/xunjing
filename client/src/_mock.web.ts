@@ -5,10 +5,10 @@ import { useAuthStore } from "./store/authStore";
 const ok = (data: any) =>
   Promise.resolve({ data: { success: true, data }, status: 200, statusText: "OK", headers: {}, config: {} } as any);
 
-const RARITIES = ["典藏", "神秘", "限定", "高端", "普通", "常见"];
+const RARITIES = ["典藏", "神秘", "限定", "高端", "常见"];
 const NAMES: Record<string, string[]> = {
   典藏: ["鼓楼晚樱"], 神秘: ["鲸歌"], 限定: ["北大楼", "仙林月色"],
-  高端: ["梧桐叶", "银杏雨", "校车票"], 普通: ["图书馆卡", "梅园猫", "杜鹃"], 常见: ["香樟", "栀子", "蒲公英"],
+  高端: ["梧桐叶", "银杏雨", "校车票"], 常见: ["香樟", "栀子", "蒲公英", "图书馆卡", "梅园猫", "杜鹃"],
 };
 let cid = 0;
 const COLLECTIONS = RARITIES.flatMap((r) =>

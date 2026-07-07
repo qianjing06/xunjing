@@ -19,7 +19,7 @@ import { getAllReports, resolveReport, banUser, ReportItem } from "../../service
 import api, { fixImageUrl } from "../../services/api";
 import { ItemDetail, EventTypeData } from "../../types";
 
-const RARITY_OPTIONS = ["典藏", "神秘", "限定", "高端", "普通", "常见"];
+const RARITY_OPTIONS = ["典藏", "神秘", "限定", "高端", "常见"];
 
 export function AdminPanelScreen({ navigation }: any) {
   const [tab, setTab] = useState<"items" | "eventTypes" | "dashboard" | "chests" | "gift" | "feedback" | "reports">("dashboard");
@@ -679,8 +679,8 @@ export function AdminPanelScreen({ navigation }: any) {
             {(["normal", "advanced"] as const).map((ct) => (
               <View key={ct} style={styles.boundsCard}>
                 <Text style={styles.boundsTitle}>{ct === "normal" ? "📦 普通宝箱" : "💎 高级宝箱"}</Text>
-                {(["典藏","神秘","限定","高端","普通","常见"] as string[]).map((r) => {
-                  const val = dropConfig[ct]?.[r] ?? (ct === "normal" ? {典藏:4,神秘:1.5,限定:4,高端:12,普通:30,常见:48.5} : {典藏:20,神秘:10,限定:20,高端:50,普通:0,常见:0})[r];
+                {(["典藏","神秘","限定","高端","常见"] as string[]).map((r) => {
+                  const val = dropConfig[ct]?.[r] ?? (ct === "normal" ? {典藏:4,神秘:1.5,限定:4,高端:12,常见:78.5} : {典藏:20,神秘:10,限定:20,高端:50,常见:0})[r];
                   return (
                     <View key={r} style={{ flexDirection: "row", alignItems: "center", marginBottom: 4, gap: spacing.sm }}>
                       <Text style={{ width: 40, ...typography.small, color: RARITY_COLORS[r] || "#999", fontWeight: "700" }}>{r}</Text>
@@ -1275,7 +1275,7 @@ const COLOR_PRESETS = [
 ];
 
 const RARITY_COLORS: Record<string, string> = {
-  "典藏": "#9B59B6", "神秘": "#FF6B6B", "限定": "#E74C3C", "高端": "#F39C12", "普通": "#3498DB", "常见": "#27AE60",
+  "典藏": "#9B59B6", "神秘": "#FF6B6B", "限定": "#E74C3C", "高端": "#F39C12", "常见": "#27AE60",
 };
 
 const styles = StyleSheet.create({

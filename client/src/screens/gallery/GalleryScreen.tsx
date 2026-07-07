@@ -13,7 +13,7 @@ import { getMyCollections } from "../../services/collection.api";
 import { getMyNotes } from "../../services/note.api";
 import { CollectionItem, NoteData } from "../../types";
 
-const RARITY_ORDER = ["典藏", "神秘", "限定", "高端", "普通", "常见"];
+const RARITY_ORDER = ["典藏", "神秘", "限定", "高端", "常见"];
 const TAPE_PALETTE = [colors.accent, colors.secondary, colors.gold, colors.primary, colors.rarity.典藏, colors.green];
 const hashNum = (s: string) => { let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0; return h; };
 

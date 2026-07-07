@@ -29,7 +29,6 @@ export const colors = {
     神秘: "#C75BB8",  // 洋红 Mythic
     限定: "#F97A66",  // 珊瑚 Limited
     高端: "#E9B23F",  // 金 Epic
-    普通: "#2C82C9",  // 海蓝 Rare
     常见: "#45C0A6",  // 薄荷 Common
   },
 
@@ -69,6 +68,5 @@ export const rarityGradients = {
   神秘: ["#C75BB8", "#6C63D6", "#45C0A6"],
   限定: ["#F97A66", "#FBA08F"],
   高端: ["#E9B23F", "#F3C868"],
-  普通: ["#2C82C9", "#5BA3DC"],
   常见: ["#45C0A6", "#7AD4BF"],
 };

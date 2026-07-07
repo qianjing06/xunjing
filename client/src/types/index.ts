@@ -25,7 +25,7 @@ export interface PublicUser {
 }
 
 // ── 藏品 ──
-export type Rarity = "典藏" | "神秘" | "限定" | "高端" | "普通" | "常见";
+export type Rarity = "典藏" | "神秘" | "限定" | "高端" | "常见";
 
 export interface CollectionItem {
   collectionId: string;
